@@ -10,6 +10,9 @@ content:
   application/vnd.mapbox.style+json:
     schema:
       type: object
+  application/vnd.maplibre.style+json:
+    schema:
+      type: object
   application/vnd.ogc.cartosym+json:
     schema:
       type: object

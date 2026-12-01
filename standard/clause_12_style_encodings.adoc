@@ -96,6 +96,34 @@ The list of operations in a server implementing all conformance classes of this 
 * POST `{baseResource}/styles`
 * PUT `{baseResource}/styles/{styleId}`
 
+[[rc_maplibre-styles]]
+=== Requirements Class "MapLibre Style"
+
+include::requirements/requirements_class_maplibre-style.adoc[]
+
+The MapLibre Style Specification is derived from the Mapbox Style Specification, version 8.
+Both specifications share a common basis, but each defines features that the other one does not support.
+A MapLibre Style document is therefore identified by its own media type.
+
+[[req_maplibre-styles_media-type]]
+[width="90%",cols="2,6a"]
+|===
+^|*Requirement {counter:req-id}* |*/req/maplibre-style/media-type*
+^|A |Every POST or PUT operation of the server that accepts a stylesheet document as content SHALL support the media type `application/vnd.maplibre.style+json`.
+|===
+
+[[req_maplibre-styles_content]]
+[width="90%",cols="2,6a"]
+|===
+^|*Requirement {counter:req-id}* |*/req/maplibre-style/content*
+^|A |Every POST or PUT operation of the server that accepts a stylesheet document as content SHALL accept valid MapLibre Style documents (version 8) without errors.
+|===
+
+The list of operations in a server implementing all conformance classes of this draft specification is:
+
+* POST `{baseResource}/styles`
+* PUT `{baseResource}/styles/{styleId}`
+
 [[rc_cscss-styles]]
 === Requirements Class "Cartographic Symbology CSS"
 
