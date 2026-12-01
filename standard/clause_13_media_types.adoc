@@ -5,7 +5,7 @@
 
 `text/html` is the HTML media type for all "web pages" provided by the API.
 
-No media types have been formally registered with IANA for the style encodings (Mapbox Styles, OGC SLD/SE or CartoSym CSS/JSON).
+No media types have been formally registered with IANA for the style encodings (Mapbox Styles, MapLibre Styles, OGC SLD/SE or CartoSym CSS/JSON).
 Temporary media types in the vnd-branch as specified below are used for now.
 
 === application/vnd.ogc.cartosym+json
@@ -51,6 +51,28 @@ Temporary media types in the vnd-branch as specified below are used for now.
 * Restrictions on usage:  none
 * Author:  n/a
 * Change controller:  Mapbox
+
+=== application/vnd.maplibre.style+json
+
+* Type name:  application
+* Subtype name:  vnd.maplibre.style+json
+* Required parameters:  n/a
+* Optional parameters:  n/a
+* Encoding considerations:  See RFC 8259, The JavaScript Object Notation (JSON) Data Interchange Format
+* Security considerations:  See Section 12 of RFC 8259
+* Interoperability considerations:  n/a
+* Published specification:  link:https://maplibre.org/maplibre-style-spec/[MapLibre Style Specification, Version 8]
+* Applications that use this media type:  Geographic information systems (GIS)
+* Additional information:
+** Deprecated alias names for this type:  n/a
+** Magic number(s):  n/a
+** File extension(s):  .json
+** Macintosh file type code(s):  n/a
+* Person to contact for further information:  n/a
+* Intended usage:  COMMON
+* Restrictions on usage:  none
+* Author:  n/a
+* Change controller:  MapLibre
 
 === application/vnd.ogc.sld+xml
 

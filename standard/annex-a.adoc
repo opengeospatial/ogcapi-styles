@@ -256,6 +256,19 @@ If no mechanism for adding/deleting resources is available, skip the test.
 Otherwise skip the test.
 |===
 
+=== Conformance Class "MapLibre Style"
+
+==== Test Case 1
+[cols=">20h,<80a",width="100%"]
+|===
+|Test id: |/conf/maplibre-style/1
+|Requirement(s): |/req/maplibre-style/media-type, /req/maplibre-style/content
+|Test purpose: | Verify that MapLibre style is supported as a style encoding
+|Test method: | If the API supports the conformance classes "Manage styles" or "Style validation", execute all test cases of the supported conformance classes using stylesheets that are MapLibre Style documents (version 8) using the media type `application/vnd.maplibre.style+json`.
+
+Otherwise skip the test.
+|===
+
 === Conformance Class "SLD 1.0"
 
 ==== Test Case 1

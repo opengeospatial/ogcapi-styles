@@ -7,9 +7,10 @@ This draft specification defines seven requirements/conformance classes for the 
 * "manage-styles" adds the capabilities for creating, updating and deleting styles.
 * "style-validation" adds the capability to validate a stylesheet.
 
-In addition, there are four requirements/conformance classes for style encodings supported by resources of the API:
+In addition, there are five requirements/conformance classes for style encodings supported by resources of the API:
 
 * "mapbox-styles" supports Mapbox Styles as a style encoding.
+* "maplibre-styles" supports MapLibre Styles as a style encoding.
 * "sld-se" supports OGC SLD 1.0 and/or 1.1 as a style encoding.
 * "csjson" supports OGC Cartographic Symbology JSON as a style encoding.
 * "cscss" supports OGC Cartographic Symbology CSS as a style encoding.
